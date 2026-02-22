@@ -1,0 +1,25 @@
+node_modules
+cache
+artifacts
+coverage
+coverage.json
+typechain
+typechain-types
+.env
+
+# Hardhat
+cache/
+artifacts/
+
+# Frontend
+frontend/node_modules
+frontend/dist
+
+# E2E
+e2e/node_modules
+e2e/test-results
+e2e/playwright-report
+
+# IDE
+.vscode
+.idea

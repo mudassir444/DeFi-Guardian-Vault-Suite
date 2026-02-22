@@ -1,0 +1,25 @@
+{
+  "name": "defi-guardian-vault-suite",
+  "version": "1.0.0",
+  "description": "A full-scale DeFi Vault with smart contracts, Web3 frontend, and automated E2E testing",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "node": "npx hardhat node",
+    "deploy": "npx hardhat run scripts/deploy.js --network localhost",
+    "deploy:local": "npx hardhat run scripts/deploy.js --network localhost",
+    "test:contracts": "npx hardhat test",
+    "test:e2e": "cd e2e && npx playwright test",
+    "test": "npx hardhat test && echo 'Contract tests passed!'",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:install": "cd frontend && npm install",
+    "e2e:install": "cd e2e && npm install && npx playwright install chromium",
+    "setup": "npm install && npm run frontend:install && npm run e2e:install",
+    "start": "npx hardhat node"
+  },
+  "keywords": ["defi", "vault", "ethereum", "hardhat", "solidity", "web3"],
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.0"
+  }
+}
